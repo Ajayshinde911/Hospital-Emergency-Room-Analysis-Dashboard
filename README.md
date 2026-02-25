@@ -86,7 +86,7 @@ The entire analysis is developed in **Microsoft Excel** using **Pivot Tables, Pi
 ---
 
 ## 📸 Dashboard Preview
-![Hospital Emergency Room Dashboard](Hospital%20Dashboard%20Final.jpg)
+![Hospital Emergency Room Dashboard](Hospital Dashboard Final .jpg)
 
 ---
 
